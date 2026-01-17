@@ -1,26 +1,139 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Primary Colors */
+  --color-primary: #273d89;
+  --color-primary-dark: #081542;
+  --color-primary-accent: #d8dd15;
+
+  /* Secondary Colors */
+  --color-red: #db0d15;
+
+  /* Neutral Colors */
+  --color-gray: #676a73;
+  --color-dark: #2a2c31;
+  --color-stroke: #acb1c6;
+
+  /* Accent Colors */
+  --color-light-green: #a8b95e;
+  --color-gold: #de8536;
+  --color-light-blue: #c6ecff;
+  --color-beige: #fbf6e3;
+  --color-cyan: #00c3d0;
+
+  /* Background & Foreground */
+  --background: #f5f5f5;
+  --foreground: #081542;
 }
 
 @theme inline {
+  /* Font */
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+
+  /* Colors */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Primary */
+  --color-primary: #273d89;
+  --color-primary-dark: #081542;
+  --color-primary-accent: #d8dd15;
+
+  /* Secondary */
+  --color-red: #db0d15;
+
+  /* Neutral */
+  --color-gray: #676a73;
+  --color-dark: #2a2c31;
+  --color-stroke: #acb1c6;
+
+  /* Accent */
+  --color-light-green: #a8b95e;
+  --color-gold: #de8536;
+  --color-light-blue: #c6ecff;
+  --color-beige: #fbf6e3;
+  --color-cyan: #00c3d0;
+
+  /* Typography - Font Sizes */
+  --font-size-h1: 32px;
+  --font-size-h2: 28px;
+  --font-size-h3: 26px;
+  --font-size-h4: 24px;
+  --font-size-h5: 22px;
+  --font-size-h6: 20px;
+
+  /* Typography - Line Heights */
+  --line-height-h1: 38px;
+  --line-height-h2: 36px;
+  --line-height-h3: 32px;
+  --line-height-h4: 30px;
+  --line-height-h5: 28px;
+  --line-height-h6: 26px;
+
+  /* Container Max Widths */
+  --container-max-width: 1440px;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+}
+
+/* Typography Classes */
+.h1 {
+  font-size: 32px;
+  line-height: 38px;
+  font-weight: 700;
+}
+
+.h2 {
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 700;
+}
+
+.h3 {
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 600;
+}
+
+.h4 {
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 600;
+}
+
+.h5 {
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 500;
+}
+
+.h6 {
+  font-size: 20px;
+  line-height: 26px;
+  font-weight: 500;
+}
+
+/* Font Weight Utilities */
+.font-light {
+  font-weight: 300;
+}
+
+.font-regular {
+  font-weight: 400;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.font-bold {
+  font-weight: 700;
 }
